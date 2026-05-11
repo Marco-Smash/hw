@@ -1,0 +1,99 @@
+{
+  "devoirs": [
+    {
+      "id": 1778502737936,
+      "nom": "Histoire",
+      "categorie": "Histoire",
+      "date": "2026-05-12",
+      "description": "Exposé en groupe",
+      "nb": "Si vous savez pas avec qui vous êtes, veuillez demander aux chefs des groupes",
+      "image": ""
+    },
+    {
+      "id": 1778503132184,
+      "nom": "Civics",
+      "categorie": "Autre",
+      "date": "2026-05-12",
+      "description": "Exposé sur les institutions de la RDC.",
+      "nb": "M. Jonathan a dit qu’on doit lui envoyer nos présentations, pour qu’il prépare bien ses questions. ( jonathan.ngoyi@ascitech.ac.cd )",
+      "image": ""
+    },
+    {
+      "id": 1778503297009,
+      "nom": "Technologie",
+      "categorie": "Maths",
+      "date": "2026-05-12",
+      "description": "Chaque groupe doit faire un logigramme de leur projet.",
+      "nb": "Sans oublier que les résultats de nos projets sont bientôt à présenter.",
+      "image": ""
+    },
+    {
+      "id": 1778503570737,
+      "nom": "Statistics",
+      "categorie": "Maths",
+      "date": "2026-05-12",
+      "description": "- Research on probability (Work in group and Individual) : \n* Definition \n* Types \n* Formula \n* Probability and statistics \n* Permutation and combination \n* Importance of probability \n                     \n-Research about types of probability and give 2 examples for each ( Work In group)",
+      "nb": "La première question est à répondre dans le cahier. Et après préparer un exposé en groupe sur ça.",
+      "image": ""
+    },
+    {
+      "id": 1778504073132,
+      "nom": "ICDL",
+      "categorie": "Autre",
+      "date": "2026-05-20",
+      "description": "Reproduire le bulletin sur Excel (à rendre sur Classroom)",
+      "nb": "",
+      "image": "https://i.ibb.co/wNRgFJHM/Capture-d-cran-2026-05-11-135154.png"
+    },
+    {
+      "id": 1778504145916,
+      "nom": "Français",
+      "categorie": "Français",
+      "date": "2026-05-13",
+      "description": "",
+      "nb": "Tous les exposés sont sensés être prêts ce Mercredi",
+      "image": "https://i.ibb.co/cXsNMBmj/IMG-5388.jpg"
+    },
+    {
+      "id": 1778504913602,
+      "nom": "Physique",
+      "categorie": "Sciences",
+      "date": "2026-05-15",
+      "description": "",
+      "nb": "Le travail sur les couleurs est à faire dans le cahier de Physique B",
+      "image": "https://i.ibb.co/ZRtRqGKs/IMG-5391.jpg"
+    },
+    {
+      "id": 1778505004824,
+      "nom": "Dessin scientifique",
+      "categorie": "Maths",
+      "date": "2026-05-15",
+      "description": "",
+      "nb": "A faire sur papier duplicateur",
+      "image": "https://i.ibb.co/GvHjHHZf/IMG-5387.jpg"
+    },
+    {
+      "id": 1778505234346,
+      "nom": "ECC",
+      "categorie": "Autre",
+      "date": "2026-05-15",
+      "description": "Faire un duplex, une chronique et l’article du lendemain se basant sur l’histoire de l’explosion en Normandie ( Le travail en binôme de la dernière fois).",
+      "nb": "Concernant l’article du lendemain : \nStructure : \n- Surtitre ( Où et quand ) \n- Titre ( Quoi et qui ) \n- Image illustrative ( Image d’explosion, etc) \n- Chapeau ( Qui, quoi, quand et où )\n- Développement ( Comment et pourquoi ) \n- Chute",
+      "image": ""
+    }
+  ],
+  "annonces": [
+    {
+      "id": 1778500447040,
+      "titre": "Correction des cahiers",
+      "contenu": "M. Guerth a dit qu’à la fin de la 4eme période il corrigera TOUT nos cahiers.\nLa 4eme période se terminera approximativement dans 2 semaines.",
+      "date": "2026-05-11T12:56:18.457Z"
+    },
+    {
+      "id": 1778500533773,
+      "titre": "Début du travail",
+      "contenu": "Mme Gloria a dit que ce mardi on commencera le travail sur la banque",
+      "date": "2026-05-11T11:55:33.773Z"
+    }
+  ]
+}
